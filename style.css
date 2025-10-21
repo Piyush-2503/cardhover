@@ -1,0 +1,15 @@
+.card{
+    border: 5px solid black;
+    border-radius: 5px;
+    background-color: cyan;
+    margin: 2px;
+    padding: 2px;
+    width: 300px;
+    display: inline-block;
+}
+img{
+    width: 300px;
+    border-radius: 5px 5px 0 0;
+    row-gap: 5px;
+
+}
